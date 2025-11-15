@@ -1,0 +1,9 @@
+.env
+config.json
+event_cache.json
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
